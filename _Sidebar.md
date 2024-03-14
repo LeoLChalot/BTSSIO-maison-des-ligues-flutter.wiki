@@ -1,7 +1,7 @@
-# [La base de données](https://github.com/LeoLChalot/BTSSIO-maison-des-ligues-flutter/wiki/bdd)
+# [Base de données](https://github.com/LeoLChalot/BTSSIO-maison-des-ligues-flutter/wiki/bdd)
 
-# [L'affichage](https://github.com/LeoLChalot/BTSSIO-maison-des-ligues-flutter/wiki/affichage)
+# [Affichage](https://github.com/LeoLChalot/BTSSIO-maison-des-ligues-flutter/wiki/affichage)
 
-# [Les modèles de données](https://github.com/LeoLChalot/BTSSIO-maison-des-ligues-flutter/wiki/modeles)
+# [Modèles de données](https://github.com/LeoLChalot/BTSSIO-maison-des-ligues-flutter/wiki/modeles)
 
-# [Les flux de données](https://github.com/LeoLChalot/BTSSIO-maison-des-ligues-flutter/wiki/flux)
+# [Flux de données](https://github.com/LeoLChalot/BTSSIO-maison-des-ligues-flutter/wiki/flux)
