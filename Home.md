@@ -10,14 +10,11 @@ La ***MAISON DES LIGUES DE LA LORRAINE***, établissement du Conseil Régional d
 
 Elle assure l’offre de services et de support technique aux différentes ligues déjà implantées (ou à venir) dans la région. 
 
-M2L souhaiterais développer un site Web type e-commerce pour la location de matériel sportif. 
+M2L souhaiterais développer une application mobile pour simplifier la gestion des stocks de l'association
 
 ### Plan du Wiki
-[1. La base de données](https://github.com/LeoLChalot/BTSSIO-maison-des-ligues/wiki/bdd)
-
-[2. API REST](https://github.com/LeoLChalot/BTSSIO-maison-des-ligues/wiki/api)
-
-[3. L'application](https://github.com/LeoLChalot/BTSSIO-maison-des-ligues/wiki/application)
-
-[4. La sécurité de vos données](https://github.com/LeoLChalot/BTSSIO-maison-des-ligues/wiki/securite)
+[1. La base de données](https://github.com/LeoLChalot/BTSSIO-maison-des-ligues-flutter/wiki/bdd)
+[2. L'affichage](https://github.com/LeoLChalot/BTSSIO-maison-des-ligues-flutter/wiki/affichage)
+[3. Les modèles de données](https://github.com/LeoLChalot/BTSSIO-maison-des-ligues-flutter/wiki/modeles)
+[3. Les flux de données](https://github.com/LeoLChalot/BTSSIO-maison-des-ligues-flutter/wiki/flux)
 
