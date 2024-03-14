@@ -19,5 +19,5 @@ M2L souhaiterais développer une application mobile pour simplifier la gestion d
 
 [3. Les modèles de données](https://github.com/LeoLChalot/BTSSIO-maison-des-ligues-flutter/wiki/modeles)
 
-[3. Les flux de données](https://github.com/LeoLChalot/BTSSIO-maison-des-ligues-flutter/wiki/flux)
+[4. Les flux de données](https://github.com/LeoLChalot/BTSSIO-maison-des-ligues-flutter/wiki/flux)
 
