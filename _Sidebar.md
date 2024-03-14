@@ -1,4 +1,4 @@
-# [Accueil du Wiki](https://github.com/LeoLChalot/BTSSIO-maison-des-ligues-flutter/wiki/M2L-%E2%80%90-Solution-Lourde)
+# [Accueil du Wiki](https://github.com/LeoLChalot/BTSSIO-maison-des-ligues-flutter/wiki)
 # [Base de données](https://github.com/LeoLChalot/BTSSIO-maison-des-ligues-flutter/wiki/bdd)
 # [Affichage](https://github.com/LeoLChalot/BTSSIO-maison-des-ligues-flutter/wiki/affichage)
 # [Modèles de données](https://github.com/LeoLChalot/BTSSIO-maison-des-ligues-flutter/wiki/modeles)
